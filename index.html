@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ambrose Onyok - My CV..</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background-image: url(cityscape.jpg);
+      background-size: 120%;
+      background-repeat: no-repeat;
+      color: #333;
+      line-height: 1.6;
+    }
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 20px;
+      font-weight: bold;
+      z-index: 1000;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    .sticky-header span {
+      font-size: 14px;
+      display: block;
+      font-weight: normal;
+      color: #ddd;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 20px auto;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .left {
+      flex: 1;
+      background: #2c3e50;
+      color: white;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      align-items: center;
+    }
+    .profile-photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      background: #eee;
+    }
+
+    .profile-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .section {
+      width: 100%;
+      background: #34495e;
+      padding: 15px;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .section:hover {
+      transform: translateY(-5px);
+    }
+
+    .section h3 {
+      margin-bottom: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.3);
+      padding-bottom: 5px;
+      font-size: 16px;
+      text-transform: uppercase;
+    }
+
+    .section p, .section li {
+      font-size: 14px;
+      color: #ecf0f1;
+    }
+
+    .section ul {
+      padding-left: 20px;
+    }
+    .right {
+      flex: 2;
+      padding: 40px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .info-box {
+      background: #f8f9fa;
+      border-left: 5px solid #2c3e50;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+
+    .info-box.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .info-box h2 {
+      font-size: 20px;
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+
+    .info-box p {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+      .left {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .section {
+        width: 45%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .section {
+        width: 100%;
+      }
+      .profile-photo {
+        width: 120px;
+        height: 120px;
+      }
+      .sticky-header {
+        font-size: 18px;
+        padding: 10px;
+      }
+      .sticky-header span {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sticky-header">
+    AMBROSE ONYOK
+    <span>Registered IT Student</span>
+  </div>
+
+  <div class="container">
+    <div class="left">
+      <div class="profile-photo">
+        <img src="ambrose.jpg" alt="ambrose Onyok">
+      </div>
+
+      <div class="section">
+        <h3>Contact</h3>
+        <p>Email: 2501202162@muni.ac.ug</p>
+        <p>Phone: +256-760-542-556</p>
+        <p>Lira, Uganda</p>
+      </div>
+
+      <div class="section">
+        <h3>Communication Skills</h3>
+        <ul>
+          <li>Public Speaking educating public on the importance and benefits of IT in the world.</li>
+          <li>Report Writing on the research methodiology.</li>
+          <li>Team Collaboration to gain experience in all IT related field.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Leadership Skills</h3>
+        <ul>
+          <li>I have been managing a team of experienced expert in the field of research in technological advancement.</li>
+          <li>Decision making and carrier guidence counceling to the youth and helping them in IT related events.</li>
+          <li>Problem Solving using IT in real time situation.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="right">
+      <div class="info-box">
+        <h2>Education Background</h2>
+        <p>Bachelor of Information Technology – Muni University</p>
+        <p>Uganda Advanced Certificate of Education (UACE) Lira Town College –  2022.</p>
+        <p>Uganda Certificate of Education (UCE) Lango College –  2020.</p>
+      </div>
+
+      <div class="info-box">
+        <h2>Experience</h2>
+        <p>Internship at XYZ Tech Solutions – Assisted in network setup and troubleshooting.</p>
+        <p>Volunteered in school ICT club – trained peers in basic computer applications.</p>
+      </div>
+
+      <div class="info-box">
+        <h2>References</h2>
+        <p>Mr. Acon Jaspher– Manager, Technology Crew UG (aconjaspher@gmail.com)</p>
+        <p>Ms. Auma Betty – IT Manager, XYZ Tech Solutions (bettyauma@gmail.com)</p>
+        <p>Mr. Ocan Maram –  Investment official Rax technology (ocanmaram@gmail.com)</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    const boxes = document.querySelectorAll('.info-box');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    boxes.forEach(box => observer.observe(box));
+  </script>
+</body>
+</html>
